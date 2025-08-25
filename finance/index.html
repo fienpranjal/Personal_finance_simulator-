@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Finance Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>💰 Personal Finance Simulator</h1>
+    <p>Play out your financial "what-if" scenarios</p>
+  </header>
+
+  <main>
+    <section id="inputs">
+      <h2>Enter Your Financial Info</h2>
+      <label>Annual Income: ₹<input type="number" id="income" value="800000" /></label>
+      <label>Annual Expenses: ₹<input type="number" id="expenses" value="500000" /></label>
+      <label>Current Debt: ₹<input type="number" id="debt" value="1000000" /></label>
+      <label>Current Investment: ₹<input type="number" id="investment" value="200000" /></label>
+      <label>Extra Annual Debt Payment: ₹<input type="number" id="extraPayment" value="50000" /></label>
+      <label>Simulation Years: <input type="number" id="years" value="10" /></label>
+      <button onclick="runSimulation()">Run Simulation</button>
+    </section>
+
+    <section id="results">
+      <h2>📊 Simulation Results</h2>
+      <canvas id="financeChart"></canvas>
+    </section>
+
+    <aside id="ai-assistant">
+      <h3>Ask the AI Assistant 🤖</h3>
+      <iframe src="https://www.bing.com/search?q=personal+finance+basics" title="AI Assistant" width="100%" height="300px"></iframe>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
